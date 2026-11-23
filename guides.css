@@ -34,3 +34,120 @@
 .yekai-buyer-guide .guide-cards-all a.btn{text-decoration:none;color:#fff!important;padding:14px 22px;min-height:0}
 @media(max-width:900px){.yekai-buyer-guide ul.guide-cards{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.yekai-buyer-guide ul.guide-cards{grid-template-columns:1fr}}
+/* 2026-11-20 galería de producto */
+.product-gallery{display:flex;flex-direction:column;gap:10px;min-width:0}
+.product-gallery .detail-product-image{max-height:none}
+.product-gallery .detail-product-image>img{object-fit:contain;background:#fff}
+.gallery-thumbs{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.gallery-thumb{flex:0 0 auto;width:76px;height:58px;padding:0;border:2px solid #e5e1dc;background:#fff;cursor:pointer;border-radius:4px;overflow:hidden}
+.gallery-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.gallery-thumb[aria-current="true"],.gallery-thumb:hover,.gallery-thumb:focus-visible{border-color:#b52b2d}
+/* familia de discos de láminas */
+.flap-family .family-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:1rem 0 1.5rem}
+.flap-family .family-grid.two{grid-template-columns:repeat(2,1fr)}
+.flap-family .family-card{margin:0;background:#fff;border:1px solid #e5e1dc;display:flex;flex-direction:column}
+.flap-family .family-card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.flap-family .family-card figcaption{padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+.flap-family .family-card figcaption span{font-size:.9rem;color:#667078;line-height:1.5}
+@media(max-width:900px){.flap-family .family-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.flap-family .family-grid,.flap-family .family-grid.two{grid-template-columns:1fr}}
+.flap-family .catalog-spec-scroll table{min-width:760px}
+/* 2026-11-20: la foto principal de la galería no se queda fija al hacer scroll */
+.product-gallery .detail-product-image{position:static!important;top:auto}
+.flap-family{margin:10px 0 60px}
+/* 2026-11-20 galería v2: foto 4:3 sin espacio blanco, flechas, grupos, datos rápidos, tarjeta con llamada */
+.product-gallery .detail-product-image{aspect-ratio:4/3!important;max-height:none!important;position:relative!important;background:#fff}
+.product-gallery .detail-product-image>img{width:100%;height:100%;object-fit:cover!important}
+.gallery-arrow{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:0;background:rgba(16,24,32,.55);color:#fff;font-size:28px;line-height:40px;cursor:pointer;padding:0}
+.gallery-arrow:hover,.gallery-arrow:focus-visible{background:#b52b2d}
+.gallery-arrow.prev{left:10px}.gallery-arrow.next{right:10px}
+.gallery-count{position:absolute;right:10px;bottom:10px;background:rgba(16,24,32,.6);color:#fff;font-size:12px;padding:3px 8px;border-radius:10px}
+.thumb-group{display:flex;flex-direction:column;gap:4px;min-width:0}
+.thumb-label{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#b52b2d}
+.gallery-thumbs{position:relative;scroll-behavior:smooth}
+.gallery-facts{background:#fff;border:1px solid #e5e1dc;border-left:4px solid #b52b2d;padding:14px 18px}
+.gallery-facts ul{margin:8px 0 10px;padding-left:18px;display:grid;grid-template-columns:1fr 1fr;gap:4px 18px;font-size:.92rem}
+.gallery-facts-link{font-weight:700;color:#b52b2d}
+@media(max-width:560px){.gallery-facts ul{grid-template-columns:1fr}}
+.range-card .card-meta{display:block;margin-top:10px;font-size:.88rem;color:#667078}
+.range-card .card-cta{display:inline-block;margin-top:12px;padding:10px 16px;background:#b52b2d;color:#fff;font-weight:700;border-radius:3px}
+.range-card:hover .card-cta{background:#8e1f21}
+#product-specifications[data-moved-specs]{margin:0 0 40px}
+a.range-card[href$="abrasive-flap-discs/"] .product-image{aspect-ratio:4/3;height:auto!important;padding:0}
+a.range-card[href$="abrasive-flap-discs/"] .product-image img{width:100%;height:100%;object-fit:cover}
+/* 2026-11-20 móvil: la regla del menú (nav absoluto) no debe aplicarse a la ruta ni a las categorías */
+nav.breadcrumb,nav.category-navigation{position:static!important;box-shadow:none!important;border-bottom:0!important;background:transparent!important}
+nav.breadcrumb{display:flex!important;padding:0!important;margin:16px 0!important}
+nav.breadcrumb{flex-direction:row!important;flex-wrap:wrap!important;gap:6px!important;align-items:baseline}
+nav.breadcrumb a,nav.breadcrumb span{display:inline!important;padding:0!important;margin:0!important;border:0!important;font-size:13px!important}
+/* 2026-11-23 diseño común de producto: galería no fija; opciones | especificaciones */
+.product-gallery .detail-product-image{aspect-ratio:1/1!important;position:static!important;top:auto!important;max-height:none!important}
+.product-gallery .detail-product-image>img{object-fit:contain!important}
+.product-gallery[data-ratio="43"] .detail-product-image{aspect-ratio:4/3!important}
+.product-gallery[data-ratio="43"] .detail-product-image>img{object-fit:cover!important}
+.product-intro{align-items:start!important}
+.product-workbench{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start;margin:10px 0 56px;padding-top:36px;border-top:1px solid #e5e1dc}
+.product-workbench #product-configurator,.product-workbench #product-specifications{margin:0!important}
+.product-workbench #product-configurator h2,.product-workbench #product-specifications h2{margin-top:0}
+.product-workbench .configuration-options{grid-template-columns:1fr 1fr}
+@media(max-width:900px){.product-workbench{grid-template-columns:1fr;gap:28px}}
+nav.breadcrumb>*{width:auto!important;flex:0 0 auto!important;display:inline-block!important}
+/* 2026-11-23 tarjetas de color en la categoría de discos de láminas */
+.color-cards{margin:40px 0 60px}
+.color-cards h2{margin-bottom:4px}
+.color-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px}
+.color-card{display:flex;flex-direction:column;background:#fff;border:1px solid #e5e1dc;text-decoration:none;color:#101820;transition:border-color .15s}
+.color-card:hover,.color-card:focus-visible{border-color:#b52b2d}
+.color-card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.color-card strong{padding:12px 14px 2px;font-size:.98rem;line-height:1.35}
+.color-card span{padding:0 14px 14px;color:#b52b2d;font-size:.88rem;font-weight:700}
+@media(max-width:900px){.color-grid{grid-template-columns:1fr 1fr}}
+/* 2026-11-23 tarjeta grande de la familia en la categoría */
+.range-grid:has(.family-hero){grid-template-columns:1fr!important}
+a.range-card.family-hero{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:center;padding:24px}
+a.range-card.family-hero .product-image{margin:0}
+.family-hero-text h2{margin-top:0}
+.card-feats{list-style:none;padding:0;margin:14px 0 4px;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;font-size:.92rem;color:#101820}
+.card-feats li{padding-left:18px;position:relative}
+.card-feats li:before{content:"";position:absolute;left:0;top:.5em;width:8px;height:8px;background:#b52b2d;border-radius:50%}
+@media(max-width:900px){a.range-card.family-hero{grid-template-columns:1fr;gap:16px;padding:16px}.card-feats{grid-template-columns:1fr}}
+/* 2026-11-23 tarjetas por forma (cepillos abrasivos) */
+.shape-cards .color-grid{grid-template-columns:repeat(3,1fr)}
+.color-card small{padding:0 14px 6px;color:#667078;font-size:.86rem}
+a.range-card[href$="abrasive-filament-brushes/"] .product-image{aspect-ratio:4/3;height:auto!important;padding:0}
+a.range-card[href$="abrasive-filament-brushes/"] .product-image img{width:100%;height:100%;object-fit:cover}
+@media(max-width:900px){.shape-cards .color-grid{grid-template-columns:1fr 1fr}}
+/* 2026-11-23 opciones de empaque */
+.pack-cards .color-grid{grid-template-columns:repeat(3,1fr)}
+.pack-card{margin:0}
+.pack-card small{padding:0 14px 14px}
+.oem-photo img.oem-pack-photo{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+@media(max-width:700px){.pack-cards .color-grid{grid-template-columns:1fr}}
+.oem-photo .oem-pack-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:min(100%,640px);margin:0 auto}
+.oem-photo .oem-pack-grid img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.oem-photo:has(.oem-pack-grid){padding:50px 6%}
+@media(max-width:900px){.oem-photo:has(.oem-pack-grid){padding:30px 16px}}
+/* 2026-11-23 portada: empaque en tira deslizable */
+.oem-photo:has(.pack-slider){padding:40px 6%}
+.pack-slider{position:relative;width:100%;max-width:560px}
+.pack-track{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:2px}
+.pack-track::-webkit-scrollbar{display:none}
+.pack-track figure{flex:0 0 calc((100% - 20px)/3);margin:0;scroll-snap-align:start;background:#fff;border:1px solid #dfe3e6}
+.pack-track img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.pack-track figcaption{padding:7px 9px;font-size:12px;font-weight:700;color:#101820;line-height:1.3}
+.pack-arrow{position:absolute;top:calc(50% - 34px);z-index:2;width:32px;height:32px;border-radius:50%;border:0;background:rgba(16,24,32,.75);color:#fff;font-size:20px;line-height:1;cursor:pointer}
+.pack-arrow[data-dir="-1"]{left:-14px}.pack-arrow[data-dir="1"]{right:-14px}
+.pack-sub{margin:10px 0 0;font-size:12px;color:#68737b;text-align:center}
+@media(max-width:700px){.pack-track figure{flex-basis:calc((100% - 10px)/2)}.pack-arrow[data-dir="-1"]{left:-6px}.pack-arrow[data-dir="1"]{right:-6px}}
+.range-card.shape-card .product-image{height:auto!important;aspect-ratio:4/3;padding:0;background:none}
+.range-card.shape-card .product-image img{width:100%;height:100%;object-fit:cover}
+/* 2026-11-23 mayoreo / distribuidores */
+.dist-cta{margin:28px 0;padding:16px 18px;border-left:4px solid #b52b2d;background:#f4f1ec;font-size:.98rem;line-height:1.55}
+.dist-cta a{font-weight:700;color:#b52b2d;white-space:nowrap}
+.wholesale-page .spec-table th{width:28%}
+/* 2026-11-23 móvil: tarjetas de categoría sin desbordar */
+@media(max-width:700px){.range-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.range-card{min-width:0}.range-card .product-image{width:auto!important;max-width:100%}.range-card .product-image img{max-width:100%;height:auto}.range-card h2{overflow-wrap:anywhere}}
+nav.breadcrumb{white-space:normal!important;flex-wrap:wrap;max-width:100%}
+nav.breadcrumb span{white-space:normal!important;overflow-wrap:anywhere}
+nav.breadcrumb>span[aria-current]{flex:1 1 100%!important;min-width:0;max-width:100%}
+#productGrid .product-image img[src*="/abrasive/"],#productGrid .product-image img[src*="/flap/"]{width:100%;height:100%;object-fit:cover}

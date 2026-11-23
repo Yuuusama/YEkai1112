@@ -49,11 +49,11 @@
       {
         "en": [
           "Mounting",
-          "Shank models: 6 mm (1/4\") hex shank. Arbor-hole wheel bore and cup thread: ask Frank."
+          "Shank models: 6.35 mm (1/4\") shank, hex or round. Nut thread made to order. Arbor-hole wheel bore: ask Frank."
         ],
         "es": [
           "Montaje",
-          "Modelos con vástago: hexagonal de 6 mm (1/4\"). Orificio del disco y rosca de la copa: consulta a Frank."
+          "Modelos con vástago: 6.35 mm (1/4\"), hexagonal o redondo. Rosca de la tuerca a pedido. Orificio del disco: consulta a Frank."
         ]
       },
       {
@@ -752,6 +752,76 @@
         "es": [
           "Construcción",
           "Láminas abrasivas superpuestas sobre un disco de soporte"
+        ]
+      },
+      {
+        "en": [
+          "Sizes",
+          "75, 100, 115, 125, 150 and 180 mm (3 to 7 in)"
+        ],
+        "es": [
+          "Medidas",
+          "75, 100, 115, 125, 150 y 180 mm (3 a 7 pulgadas)"
+        ]
+      },
+      {
+        "en": [
+          "Bore",
+          "16 mm on 100 mm; 22 mm (7/8 in) on 115–180 mm"
+        ],
+        "es": [
+          "Barreno",
+          "16 mm en 100 mm; 22 mm (7/8\") de 115 a 180 mm"
+        ]
+      },
+      {
+        "en": [
+          "Abrasive cloth",
+          "Zirconia (blue), ceramic (red, burgundy), green, calcined aluminium oxide (brown), black"
+        ],
+        "es": [
+          "Tela abrasiva",
+          "Zirconia (azul), cerámica (roja, vino), verde, óxido de aluminio calcinado (café), negra"
+        ]
+      },
+      {
+        "en": [
+          "Grit",
+          "40, 60, 80, 120"
+        ],
+        "es": [
+          "Grano",
+          "40, 60, 80, 120"
+        ]
+      },
+      {
+        "en": [
+          "Shape",
+          "Flat (T27) and conical (T29)"
+        ],
+        "es": [
+          "Forma",
+          "Plano (T27) y cónico (T29)"
+        ]
+      },
+      {
+        "en": [
+          "Backing",
+          "Fiberglass (standard), black plastic, orange vented"
+        ],
+        "es": [
+          "Respaldo",
+          "Fibra de vidrio (estándar), plástico negro, naranja ventilado"
+        ]
+      },
+      {
+        "en": [
+          "Packing",
+          "10 discs per inner box; 200 per carton (100 for 150 and 180 mm)"
+        ],
+        "es": [
+          "Empaque",
+          "10 discos por caja interior; 200 por caja (100 en 150 y 180 mm)"
         ]
       }
     ],
