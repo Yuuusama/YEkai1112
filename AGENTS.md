@@ -142,3 +142,26 @@ AGENTS.md / CLAUDE.md / PROJECT_STATUS.md   协作文档（已在 _redirects 里
 1. 在 Netlify 确认部署成功，打开线上首页和改动的页面检查。
 2. 在 Google Search Console 用"网址检查"请求收录主要改动页（每天限量，只提交重要的）。
 3. 在 `main` 上打版本标签，更新 `PROJECT_STATUS.md` 的"当前线上版本"。
+
+---
+
+## 10. 分工与暗号（Claude ↔ GPT / Codex）
+
+### 默认分工（Frank 可随时临时改）
+| 谁 | 主要负责 | 尽量不动 |
+|---|---|---|
+| **Claude** | 文字内容和 SEO：标题、描述、指南（英/西）、产品文案、sitemap、hreflang、结构化数据、Search Console 数据分析 | 样式文件 `*.css`、`site.js`、`app.js`、版式结构 |
+| **GPT / Codex** | 设计和功能：`*.css`、版式、图片处理、`site.js` / `app.js` / `gallery.js` / `quote.js` 等交互 | 页面文字、title / description、sitemap、`_redirects` |
+
+两边都要改同一个文件时（例如产品页 HTML），先在 `PROJECT_STATUS.md` 的"进行中"表里登记，后来的一方等前一方合并后再动。
+
+### 暗号
+1. **开工口令**：Frank 说 `开工：<任务>`。
+2. **开工回执**：AI 动手前第一句必须回：
+   `已同步：main=<最新提交前 7 位>，进行中=<表里登记的内容或"无">，我改：<文件/目录>，分支：<分支名>`
+   ——说明已经 fetch 最新代码、读过 AGENTS.md 和 PROJECT_STATUS.md，并且登记了。
+3. **提交说明前缀**：Claude 的提交以 `[Claude]` 开头，Codex 的以 `[Codex]` 开头。
+4. **完工口令**：AI 做完回：
+   `完工：分支=<分支名>，改了<N>个文件，PROJECT_STATUS 已更新，未合并`
+5. **上线口令**：只有 Frank 说 `上线` 才合并到 `main`。
+6. **撞车口令**：发现对方正在改同一批文件，回 `撞车：<文件>`，然后停下等 Frank 决定。

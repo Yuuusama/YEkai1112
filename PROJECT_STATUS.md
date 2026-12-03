@@ -20,7 +20,7 @@
 
 | 谁 | 分支 | 改动范围 | 开始日期 | 状态 |
 |---|---|---|---|---|
-| Claude | 建议分支名 `claude/2026-12-03-collab-r32`（还没建） | 协作文档 6 个文件（AGENTS.md、CLAUDE.md、PROJECT_STATUS.md、.gitignore、.gitattributes、_redirects）+ r32 的 18 个页面 | 2026-12-03 | **已写进 Frank 本地仓库，未提交**。现在位于 `main` 的工作区。提交前先在 GitHub Desktop 点 New branch（改动会自动带过去），再 Commit、Publish branch |
+| Claude | `claude/2026-12-03-collab-r32` | 协作文档 6 个文件 + r32 的 18 个页面 | 2026-12-03 | 已推送到 GitHub（提交 3fcbc51），另补一次提交加 AGENTS.md 第 10 节；**未合并，等 Frank 说"上线"** |
 
 ---
 
