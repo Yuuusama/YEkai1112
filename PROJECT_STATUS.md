@@ -1,7 +1,7 @@
 # PROJECT_STATUS.md — yekaifrank.com 项目状态
 
 > 每个 AI 开工前先读这里，完工后更新这里。只追加或修改与自己工作相关的部分，不要删别人的记录。
-> 最后更新：2026-12-03，Claude
+> 最后更新：2026-12-13，Claude
 
 ---
 
@@ -20,7 +20,7 @@
 
 | 谁 | 分支 | 改动范围 | 开始日期 | 状态 |
 |---|---|---|---|---|
-| Claude | `claude/2026-12-03-collab-r32` | 协作文档 6 个文件 + r32 的 18 个页面 | 2026-12-03 | 已推送到 GitHub（提交 3fcbc51），另补一次提交加 AGENTS.md 第 10 节；**未合并，等 Frank 说"上线"** |
+| Claude | `claude/2026-12-03-collab-r32` | 协作文档 + r32 的 18 个页面（已推送 db40ebe）；12-08 追加：6 个西语页面用墨西哥叫法（carda de nylon、minipulidora）+ sitemap 更新日期（写在 Frank 本地仓库，待提交） | 2026-12-03 | **未合并，等 Frank 说"上线"** |
 
 ---
 
@@ -50,6 +50,13 @@
 3. 6 个页面标题或描述加尺寸 / Wholesale / mayoreo：products/crimped-wire-cup-brushes、products/red-knotted-wire-cup-brush、products/twisted-wire-grass-trimmer-heads、products/3-and-6-bundle-wire-trimmer-heads、wire-grass-trimmer-head、es/products/crimped-wire-cup-brushes。
 
 Pinterest 已用 DNS TXT 记录验证，网页里的 meta 是备用。
+
+
+### 12-08 追加（同一分支，待提交）
+- Search Console 墨西哥 7 天查询词：carda trenzada、que es una carda、carda de nylon、carda pulidora、carda para minipulidor。网站原来全站没有 "minipulidora"，西语磨料丝页用的是 "cepillos de nylon"。
+- 改了 6 个西语页面的标题和描述，碗刷指南加了一句 minipulidora：es/abrasive-filament-brush、es/products/abrasive-filament-brushes、es/products/abrasive-cup-brush-with-nut、es/guias/carda-copa-para-pulidora、es/products/red-knotted-wire-cup-brush、es/products/crimped-wire-cup-brushes。
+- sitemap.xml 的 lastmod 原来 91 页停在 2026-11-16，现在按每个文件真实的最后修改日期填写。
+- 12-13 再追加：28 天数据里西语出现 "tipos de cardas"（14 次）、"cepillo de nylon abrasivo"。es/guias/carda-circular-o-carda-copa 改标题为"Tipos de cardas…"，加了"Tipos de cardas"一节（含"qué es una carda"的定义和 4 种产品链接）；西语磨料丝分类页标题加上"(cepillo de nylon)"。
 
 ---
 
